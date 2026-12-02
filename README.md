@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository will be archived on December 15, 2026 and deleted on March 15, 2027.
+
 # Amazon EKS Blueprints for Terraform
 
 [![e2e-test](https://github.com/aws-ia/terraform-aws-eks-blueprints/actions/workflows/e2e-test.yml/badge.svg)](https://github.com/aws-ia/terraform-aws-eks-blueprints/actions/workflows/e2e-test.yml)
